@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Privacy policy
+    url: https://hamlaouiyassine.github.io/dressme-app/privacy.html
+    about: How DressMe handles your photos, calendar and wardrobe.
+  - name: Help and FAQ
+    url: https://hamlaouiyassine.github.io/dressme-app/support.html
+    about: Answers to common questions, before you open a request.

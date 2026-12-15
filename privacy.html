@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · DressMe</title>
+  <meta name="description" content="How DressMe handles your photos, calendar and wardrobe: no account, no DressMe cloud, no analytics. Everything stays on your iPhone and on the DressMe server you run.">
+  <meta name="theme-color" content="#FBF6EC">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="DressMe home"><img src="assets/img/icon.png" alt=""><span>DressMe</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="./">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <a class="contact" href="support.html" aria-label="Contact and support">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1h-9l-4.5 3.5V17H4a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z"/><path d="M7.5 10h9M7.5 13h6"/></svg>
+        <span>Contact</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="doc">
+    <div class="wrap">
+      <span class="kicker">Privacy policy</span>
+      <h1>Your wardrobe stays <em>yours</em></h1>
+      <p class="intro">DressMe is an iPhone app made by a team of students at ESPRIT. This policy explains what the app uses, where it goes, how long it is kept and how to delete it. It covers the DressMe iPhone app, the DressMe server it talks to, and this website.</p>
+      <p class="meta">Last updated: 15 December 2026</p>
+
+      <div class="summary">
+        <h2>The short version</h2>
+        <ul>
+          <li><b>No account and no <span class="nb">sign-in</span>.</b> DressMe never asks for your name, email or password.</li>
+          <li><b>No DressMe cloud.</b> The app talks only to the DressMe server that you run on a computer on your own network. We, the DressMe team, never receive your photos, your calendar or your wardrobe.</li>
+          <li><b>No analytics, no ads, no tracking.</b> The app contains no <span class="nb">third-party</span> SDKs.</li>
+          <li><b>One outside service sees anything:</b> a weather forecast service receives the map coordinates and dates of your events, never their titles or place names.</li>
+          <li><b>You can delete everything</b>, one garment at a time or all at once.</li>
+        </ul>
+      </div>
+
+      <h2 id="how">How DressMe works</h2>
+      <p>DressMe has two parts. The <b>iPhone app</b> takes the photos, reads your calendar and shows the results. The <b>DressMe server</b> is a program that runs on a computer on the same <span class="nb">Wi-Fi</span> network as your phone; it runs the four models and keeps your wardrobe. You install and run that server yourself, so the data it holds stays on your computer.</p>
+      <p>The app finds the server on your local network by itself, or you type its address. The server prints a <span class="nb">six-digit</span> pairing code; the app sends that code with every request, so other devices on the network cannot use your server. Traffic between the app and the server stays on your local network and is not encrypted, so use a network you trust, such as your home <span class="nb">Wi-Fi</span> or your phone's own hotspot.</p>
+      <p>The app also has a <b>demo mode</b> with <span class="nb">built-in</span> example data. In demo mode the app sends nothing to anyone.</p>
+
+      <h2 id="what">What the app uses, and why</h2>
+      <div class="table-scroll">
+        <table class="data">
+          <thead><tr><th>Data</th><th>What happens to it</th></tr></thead>
+          <tbody>
+            <tr><td>Garment photos</td><td>Taken with the camera or picked from your photo library, only when you add a garment. Before anything is sent, the app cuts the garment out of the photo on your phone with Apple's <span class="nb">on-device</span> Vision framework, so the room around it is not uploaded. If the <span class="nb">cut-out</span> fails, the whole photo is sent instead. The server keeps the picture, its labels and a list of numbers that describes it (an "embedding"), so it can recognise similar garments later.</td></tr>
+            <tr><td>Calendar events</td><td>With your permission, the app reads the events in your calendars for the next seven days. When the Today screen opens, it sends the title, time, place and notes of those events to your DressMe server, which works out the occasion and the weather. When you ask for outfits for an event, that event is sent again. The server uses them to answer and does not save them. Events you add by hand in the app are kept in the phone's memory and disappear when the app is closed.</td></tr>
+            <tr><td>Style profile</td><td>Your style preferences, budget, the inspiration looks you save, and your answers to "Was this warning useful?" are kept on your server, to rank outfits and products for you.</td></tr>
+            <tr><td>App settings</td><td>Your server's address, the pairing code, demo or live mode, and light or dark appearance are kept on your phone.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin-top:16px">DressMe does not use your location, contacts, health data, microphone or advertising identifier. Camera, photo library and calendar access are each asked for by iOS, and you can turn them off at any time in the iPhone's Settings app under DressMe. Without calendar access you can still add events by hand.</p>
+
+      <h2 id="third">Outside services</h2>
+      <h3>Weather: <span class="nb">Open-Meteo</span></h3>
+      <p>To dress you for the weather, the DressMe server asks <a href="https://open-meteo.com/"><span class="nb">Open-Meteo</span></a>, a free weather forecast service, for the forecast at each event's place and time. The server turns a place name into map coordinates using a <span class="nb">built-in</span> list of places; when an event has no place, it uses Tunis, and when the place is not on the list, no forecast is requested at all. <span class="nb">Open-Meteo</span> receives only the coordinates and dates, from your server's internet connection. It never receives event titles, place names, notes or photos.</p>
+      <h3>Model files: Hugging Face</h3>
+      <p>The first time the server runs, it downloads the encoder's model files from <a href="https://huggingface.co/">Hugging Face</a>. This download sends none of your data.</p>
+      <h3>Shop links</h3>
+      <p><span class="nb">Buy-check</span> can show a link to a product on a seller's website. If you tap it, the page opens in your browser, and that website's own privacy policy applies. DressMe never buys anything and never shares your wardrobe with sellers.</p>
+      <p>Apart from these, the app and the server use no outside services: no analytics, crash reporting, advertising or tracking.</p>
+
+      <h2 id="keep">How long data is kept, and deleting it</h2>
+      <ul>
+        <li><b>One garment:</b> delete it in the app. The server removes its photo, labels and embedding.</li>
+        <li><b>Everything on the phone:</b> delete the DressMe app. Its settings go with it.</li>
+        <li><b>Everything on the server:</b> stop the DressMe server and delete its data folder on your computer. Your wardrobe, style profile and feedback are kept there until you do.</li>
+      </ul>
+      <p>Because your data is never sent to us, we cannot see it, and there is nothing for us to delete on your behalf.</p>
+
+      <h2 id="children">Children</h2>
+      <p>DressMe is not intended for children under 13. The team does not collect personal data from anyone, children included.</p>
+
+      <h2 id="site">This website</h2>
+      <p>This website is a set of static pages hosted by GitHub Pages. It uses no cookies, no analytics and no scripts, and its fonts are served from the site itself. GitHub may record technical information such as your IP address when you visit, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+      <h2 id="changes">Changes and contact</h2>
+      <p>If DressMe changes the way it handles data, this page will be updated and its date changed. For a question about privacy, see the <a href="support.html">support page</a>.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Yassine Hamlaoui and the DressMe team · ESPRIT</span>
+      <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

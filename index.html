@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DressMe: Wear What You Own</title>
+  <meta name="description" content="DressMe is an iPhone app that understands your wardrobe, dresses you for the events in your calendar from the clothes you already own, and only suggests a purchase when it adds value. An ESPRIT data science project.">
+  <meta name="theme-color" content="#FBF6EC">
+  <meta property="og:title" content="DressMe: Wear What You Own">
+  <meta property="og:description" content="An iPhone app that dresses you for your calendar from the clothes you already own, and only suggests a purchase when it adds value.">
+  <meta property="og:image" content="https://hamlaouiyassine.github.io/dressme-app/assets/img/icon.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Fraunces-Variable.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="./" aria-label="DressMe home"><img src="assets/img/icon.png" alt=""><span>DressMe</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="./" aria-current="page">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+      <a class="contact" href="support.html" aria-label="Contact and support">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5h16a1 1 0 0 1 1 1v9.5a1 1 0 0 1-1 1h-9l-4.5 3.5V17H4a1 1 0 0 1-1-1V6.5a1 1 0 0 1 1-1z"/><path d="M7.5 10h9M7.5 13h6"/></svg>
+        <span>Contact</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap hero">
+      <div>
+        <span class="tag"><i></i>ESPRIT Advanced Data Science project · 2026</span>
+        <h1>Wear what you <em>already own</em></h1>
+        <p class="lede">DressMe is an iPhone app that understands your wardrobe, dresses you for the events in your calendar using looks made by real people, and only suggests buying something when it genuinely adds value.</p>
+        <div class="actions">
+          <a class="btn" href="#how">See how it works
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn outline" href="privacy.html">Your privacy
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></a>
+        </div>
+        <p class="fine">DressMe is a student project and is not on the App Store. The app works with the DressMe server, which runs on a computer on your own <span class="nb">Wi-Fi</span>: there is no DressMe cloud and no account.</p>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <div class="phone back"><img src="assets/img/4-outfits.jpg" alt="" width="692" height="1500"></div>
+        <div class="phone front"><img src="assets/img/2-wardrobe.jpg" alt="" width="692" height="1500"></div>
+        <div class="float f1"><img src="assets/img/sweater.png" alt=""><div><b>You may already own this</b><span>Green sweater · </span><span class="score">0.92</span></div></div>
+        <div class="float f2"><b>Sarah's wedding</b><span>Tomorrow · 19:00 · 19° breezy</span></div>
+      </div>
+    </div>
+
+    <section class="cream" id="features">
+      <div class="wrap">
+        <div class="head">
+          <span class="kicker">What it does</span>
+          <h2>Four questions, <em>one wardrobe</em></h2>
+          <p>Each answer comes from its own model, chosen against simpler baselines and measured on data it never saw.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <span class="num">01 · Understand</span>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><path d="M9 8.5 12 7l3 1.5 2 3-1.5 1-.5-.7V17H9v-5.2l-.5.7-1.5-1z"/></svg></div>
+            <h3>What is it?</h3>
+            <p>Photograph a garment and DressMe names it: category, colour, pattern, season and how formal it is. You can correct any label before saving.</p>
+            <span class="quote">"Sweater · green · winter"</span>
+          </article>
+          <article class="feature">
+            <span class="num">02 · Avoid doubles</span>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="6" width="11" height="13" rx="2"/><path d="M8 3h11a2 2 0 0 1 2 2v11"/></svg></div>
+            <h3>Do I own it already?</h3>
+            <p>Before you add something new, DressMe compares it with everything you own and shows your three closest <span class="nb">look-alikes</span>.</p>
+            <span class="quote">"You may already own this"</span>
+          </article>
+          <article class="feature">
+            <span class="num">03 · Dress</span>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="m9 15 2 2 4-4"/></svg></div>
+            <h3>What do I wear?</h3>
+            <p>For an event in your calendar, DressMe reads the occasion and the weather, then builds three different outfits from your own clothes.</p>
+            <span class="quote">"Three outfits for Sarah's wedding"</span>
+          </article>
+          <article class="feature">
+            <span class="num">04 · <span class="nb">Buy-check</span></span>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/><path d="m9.5 14 1.8 1.8 3.2-3.3"/></svg></div>
+            <h3>Is it worth buying?</h3>
+            <p>Thinking of buying something? First DressMe looks for a piece you own that can stand in. Then it ranks products by how many new outfits they unlock, within your budget.</p>
+            <span class="quote">"Not needed · Think twice · Recommended"</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="screens">
+      <div class="wrap">
+        <div class="head center">
+          <span class="kicker">The app</span>
+          <h2>From your calendar <em>to your closet</em></h2>
+        </div>
+        <div class="gallery">
+          <figure class="shot"><div class="phone"><img src="assets/img/1-today.jpg" alt="Today screen: the next event, Sarah's wedding tomorrow at 19:00 in La Marsa, with its occasion and weather and a Prepare 3 outfits button." width="692" height="1500" loading="lazy"></div>
+            <figcaption><b>Today</b><span>Your calendar, read on the phone</span></figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="assets/img/2-wardrobe.jpg" alt="Wardrobe screen: a grid of garments including a navy blazer, white shirt, beige trousers and green sweater." width="692" height="1500" loading="lazy"></div>
+            <figcaption><b>Wardrobe</b><span>Every garment, understood</span></figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="assets/img/3-scan.jpg" alt="Scan screen: a new green sweater is recognised, and DressMe warns that a similar green sweater is already in the wardrobe, with a similarity of 0.92." width="692" height="1500" loading="lazy"></div>
+            <figcaption><b>Scan</b><span>"You may already own this"</span></figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="assets/img/4-outfits.jpg" alt="Outfits screen: option A for the wedding, an inspiration look matched to the user's navy blazer, white shirt, beige trousers and brown shoes, with a missing belt." width="692" height="1500" loading="lazy"></div>
+            <figcaption><b>Outfits</b><span>Real looks, mapped to your clothes</span></figcaption></figure>
+          <figure class="shot"><div class="phone"><img src="assets/img/5-buy.jpg" alt="Buy-check screen: for a belt under 50 TND, DressMe first suggests a brown watch strap you own, then ranks a brown leather belt as recommended." width="692" height="1500" loading="lazy"></div>
+            <figcaption><b><span class="nb">Buy-check</span></b><span>Only buy what adds value</span></figcaption></figure>
+        </div>
+        <p class="note">Screens follow the app's real layout and wording. The garments are drawn for this site.</p>
+      </div>
+    </section>
+
+    <section class="forest" id="how">
+      <div class="wrap">
+        <div class="head center">
+          <span class="kicker">How it works</span>
+          <h2>One photo. One vector. <em style="color:#E59A73">Four answers.</em></h2>
+          <p>Every model shares one fashion encoder, <span class="nb">Marqo-FashionSigLIP</span>, chosen by benchmark against FashionCLIP, CLIP and DINOv2. Each garment becomes 768 numbers, stored once and reused by all four models.</p>
+        </div>
+        <div class="pipeline">
+          <div class="step photo"><small>Your photo</small><img src="assets/img/sweater.png" alt="A green sweater, cut out on the phone"><span>Cut out on the phone</span></div>
+          <div class="arrow"></div>
+          <div class="step"><small>Shared encoder</small><b><span class="nb">Marqo-FashionSigLIP</span></b><span>Pretrained, not retrained</span></div>
+          <div class="arrow"></div>
+          <div class="step vec"><small>One vector</small><code>0.32 −0.17 … 0.61</code><span>768 numbers</span></div>
+          <div class="arrow"></div>
+          <div class="answers">
+            <div class="answer"><i>1</i><div><b>What is it?</b><span>sweater · green · winter</span></div></div>
+            <div class="answer"><i>2</i><div><b>Do I own it?</b><span>new · similar · duplicate</span></div></div>
+            <div class="answer"><i>3</i><div><b>What do I wear?</b><span>three outfits for your event</span></div></div>
+            <div class="answer"><i>4</i><div><b>Worth buying?</b><span>not needed · think twice · recommended</span></div></div>
+          </div>
+        </div>
+        <div class="link-row">
+          <span class="pill">iPhone app</span><span class="wire">⟷ your <span class="nb">Wi-Fi</span> ⟷</span><span class="pill">DressMe server on your computer</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="principles">
+      <div class="wrap">
+        <div class="head">
+          <span class="kicker">Principles</span>
+          <h2>Built on <em>three promises</em></h2>
+        </div>
+        <div class="principles">
+          <div class="principle"><h3>Looks made by people</h3><p>Outfit ideas come from looks people actually put together, never from <span class="nb">AI-generated</span> images. DressMe maps each look onto the clothes you own.</p></div>
+          <div class="principle"><h3>Your wardrobe first</h3><p>A purchase is the last resort. Before any product, DressMe checks whether something you own can do the job, and says when buying is optional.</p></div>
+          <div class="principle"><h3>Your privacy, respected</h3><p>Calendar events are read on the phone and garments are cut out before anything leaves it. Everything is kept on your own server, not in a cloud. <a href="privacy.html">Read the privacy policy</a>.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cream" id="results">
+      <div class="wrap">
+        <div class="head">
+          <span class="kicker">Measured, not guessed</span>
+          <h2>Results on <em><span class="nb">held-out</span> data</em></h2>
+          <p>Labels were made by hand, the volunteer's wardrobe was split by garment, and weaker results are reported as they are.</p>
+        </div>
+        <div class="stats">
+          <div class="stat"><div class="v">0.89</div><div class="l">Garment category</div><div class="d"><span class="nb">Macro-F1</span> on <span class="nb">held-out</span> phone photos of a real wardrobe</div></div>
+          <div class="stat"><div class="v">90%</div><div class="l">Duplicate warnings</div><div class="d">Precision, catching 94% of real duplicates</div></div>
+          <div class="stat"><div class="v">0.900</div><div class="l">"Goes together"</div><div class="d">Outfit compatibility AUC on the Polyvore test set</div></div>
+          <div class="stat"><div class="v">325</div><div class="l">Automated tests</div><div class="d">267 fast Python tests and 58 Swift tests for the app's logic</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="team">
+      <div class="wrap team">
+        <div class="head" style="margin-bottom:0">
+          <span class="kicker">Who made it</span>
+          <h2>A team project at <em>ESPRIT</em></h2>
+          <p>DressMe was built by four students for the Advanced Data Science course in the <span class="nb">2026–2027</span> academic year, as a SwiftUI iPhone app and a Python server with four machine-learning models.</p>
+        </div>
+        <div class="people">
+          <div class="person"><span class="av">YH</span><div><b>Yassine Hamlaoui</b><span>Team member</span></div></div>
+          <div class="person"><span class="av">SO</span><div><b>Skander Omar</b><span>Team member</span></div></div>
+          <div class="person"><span class="av">MB</span><div><b>Majd Eddine Ben Abdallah</b><span>Team member</span></div></div>
+          <div class="person"><span class="av">RB</span><div><b>Rayen Bouazizi</b><span>Team member</span></div></div>
+          <div class="person sup"><span class="av">JH</span><div><b>Jihen Hlel</b><span>Supervisor</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cream" id="help">
+      <div class="wrap cards">
+        <a class="card-link" href="privacy.html"><div><h3>Privacy policy</h3><p>What DressMe uses, where it is kept and how to delete it.</p></div>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+        <a class="card-link" href="support.html"><div><h3>Help and support</h3><p>Answers to common questions, and how to reach the team.</p></div>
+          <span class="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Yassine Hamlaoui and the DressMe team · ESPRIT</span>
+      <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a></nav>
+    </div>
+  </footer>
+</body>
+</html>

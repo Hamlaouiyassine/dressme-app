@@ -1,0 +1,33 @@
+name: Ask a question or report a problem
+description: Get help with DressMe.
+title: "[Support] "
+labels: ["support"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for getting in touch. **This page is public**: please don't include photos of your clothes, calendar events, your server's address, your pairing code or other personal details.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, or what's your question?
+      description: If something went wrong, say what you did, what you expected and what you saw instead.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of DressMe?
+      options:
+        - Connecting to the server
+        - Adding or recognising garments
+        - Duplicate warnings
+        - Today and outfits
+        - Inspire
+        - Shop and Buy-check
+        - Something else
+  - type: input
+    id: device
+    attributes:
+      label: iPhone model and iOS version
+      placeholder: e.g. iPhone 15, iOS 26.1
